@@ -46,7 +46,7 @@ If your node is not able to POST to the server, it will be logging errors.
 | MacOS  | `~/Library/RaiBlocks/logs` |
 | Windows  | `C:\Users\<user>\AppData\Local\RaiBlocks\logs` |
 
-Check that the settings in the nodes `config.json` (see above) match the host and port that `nano-stream-x` says it has started as server on when it starts up.
+Check that the settings in the node's `config.json` (see above) match the host and port that `nano-stream-x` says it running on when it starts up.
 
 Check that you have configured things correctly if you're running the dockerized Nano container (see above).
 
