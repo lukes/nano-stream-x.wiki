@@ -1,1 +1,1 @@
-Welcome to the nano-stream-x wiki!
+* [Configure your Nano node to send data to the nano stream x](https://github.com/lukes/nano-stream-x/wiki/Configure-your-Nano-node-to-send-data-to-the-nano-stream-x)
